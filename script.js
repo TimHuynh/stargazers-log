@@ -10,3 +10,4 @@ fetch("events.json")
   });
 
   // Mismatched file name?
+  // Implied by GitHub Docs (Home / Get started // Start your journey / Review changes)
